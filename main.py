@@ -1,6 +1,6 @@
 import pathlib
 
-ADVICE = "Check git status first, read your local docs, and leave every file cleaner than you found it."
+ADVICE = "Read AGENTS.md first, check git status to inspect the workspace, and test your assumptions before writing."
 
 def main():
     output_dir = pathlib.Path("/output")
